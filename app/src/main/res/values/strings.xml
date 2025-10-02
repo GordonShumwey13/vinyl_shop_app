@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Pizza (Compose)</string>
+    <string name="title">Розрахунок вартості піци</string>
+    <string name="size_label">Розмір</string>
+    <string name="delivery_switch">Потрібна доставка</string>
+    <string name="calc">Розрахувати</string>
+    <string name="price">Вартість: %1$.2f грн</string>
+    <string name="choose_toppings">Оберіть топінги</string>
+</resources>
