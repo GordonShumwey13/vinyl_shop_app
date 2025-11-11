@@ -1,4 +1,4 @@
-package com.example.pizza_compose
+package com.example.vinylstore
 
 import org.junit.Test
 

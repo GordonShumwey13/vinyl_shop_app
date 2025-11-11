@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.vinylstore.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_vinyls"
+            app:destination="@id/vinylsFragment" />
+        <action
+            android:id="@+id/action_home_to_artists"
+            app:destination="@id/artistsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/vinylsFragment"
+        android:name="com.example.vinylstore.VinylsFragment"
+        android:label="Vinyls">
+        <action
+            android:id="@+id/action_vinyls_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_vinyls_to_artists"
+            app:destination="@id/artistsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/artistsFragment"
+        android:name="com.example.vinylstore.ArtistsFragment"
+        android:label="Artists">
+        <action
+            android:id="@+id/action_artists_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_artists_to_vinyls"
+            app:destination="@id/vinylsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/vinylDetailFragment"
+        android:name="com.example.vinylstore.VinylDetailFragment"
+        android:label="Vinyl Details">
+        <argument
+            android:name="vinyl"
+            app:argType="com.example.vinylstore.Vinyl" />
+    </fragment>
+
+    <action
+        android:id="@+id/action_vinyls_to_detail"
+        app:destination="@id/vinylDetailFragment" />
+
+</navigation>
